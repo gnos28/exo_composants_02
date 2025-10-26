@@ -1,0 +1,46 @@
+/* Style pour le composant d'instructions */
+.instructions {
+  background-color: #fdf9e4;
+  border: 2px solid #f1c40f;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 2rem auto;
+  max-width: 800px;
+  font-family: sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+.instructions h2,
+.instructions h3,
+.instructions h4 {
+  color: #c0392b;
+}
+
+.instructions h3 {
+  border-bottom: 2px solid #e67e22;
+  padding-bottom: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.instructions .step {
+  margin-top: 1rem;
+  padding-left: 1rem;
+  border-left: 3px solid #e67e22;
+}
+
+.instructions code {
+  background-color: #e8f6f3;
+  color: #138d75;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.instructions ol {
+  padding-left: 2rem;
+}
+
+.instructions li {
+  margin-bottom: 0.5rem;
+}
