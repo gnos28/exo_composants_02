@@ -1,3 +1,21 @@
+import React from "react";
+
+const UserProfile = ({ user }) => {
+  return (
+    <div>
+      <h2>{user.name}</h2>
+      <h3>{user.jobTitle}</h3>
+      <ul>
+        {user.skills.map((skill) => (
+          <li key={skill}>{skill}</li>
+        ))}
+      </ul>
+      <img src={user.avatarUrl} alt="I dont know" />
+    </div>
+  );
+};
+
+export default UserProfile;
 // ÉTAPE 1 : Créez le composant UserProfile
 //
 // Ce composant doit :

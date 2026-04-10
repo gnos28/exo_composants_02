@@ -1,3 +1,18 @@
+import React from "react";
+import UserProfile from "./UserProfile";
+
+const UserList = ({ users }) => {
+  return (
+    <div>
+      {users.map((user) => (
+        <UserProfile key={user.id} user={user} />
+      ))}
+    </div>
+  );
+};
+
+export default UserList;
+
 // ÉTAPE 2 : Créez le composant UserList
 //
 // Ce composant doit :
